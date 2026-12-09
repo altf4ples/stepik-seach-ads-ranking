@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+data/*.csv
+data/*.csv.gz
+models/*
+!models/.gitkeep
+reports/*
+!reports/.gitkeep
+submission.csv
+submission-top10.txt

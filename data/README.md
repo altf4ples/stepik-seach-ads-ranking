@@ -1,0 +1,1 @@
+Поместите сюда `train.csv.gz`, `test.csv.gz` и `sample_submission.csv` из архива Stepik. Данные не коммитятся в Git (см. `.gitignore`).
